@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Связаться с преподавателем - Информатика</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>Учитель Информатики</span>
+            </div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="contact.html" class="active">Связаться</a></li>
+                    <li><a href="resources.html">Полезные ресурсы</a></li>
+                </ul>
+                <div class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="contact-page">
+                <h1>Написать преподавателю</h1>
+                <p>Заполните форму ниже, и я обязательно отвечу вам на электронную почту в течение 1-2 дней.</p>
+                <form id="feedback-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <input type="text" name="_gotcha" style="display:none">
+                    <div class="form-group">
+                        <label for="name">Ваше имя <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required maxlength="50">
+                        <small class="error-message" id="name-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="class">Класс</label>
+                        <select id="class" name="class">
+                            <option value="">Выберите класс</option>
+                            <option>5 класс</option><option>6 класс</option><option>7 класс</option>
+                            <option>8 класс</option><option>9 класс</option><option>10 класс</option>
+                            <option>11 класс</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Ваш Email (для ответа)</label>
+                        <input type="email" id="email" name="email">
+                        <small class="error-message" id="email-error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение или вопрос <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" required minlength="10" maxlength="1000"></textarea>
+                        <small class="error-message" id="message-error"></small>
+                    </div>
+                    <div class="form-group captcha">
+                        <label>Проверка: сколько будет 2 + 2? <span class="required">*</span></label>
+                        <input type="text" id="captcha" name="captcha">
+                        <small class="error-message" id="captcha-error"></small>
+                    </div>
+                    <button type="submit" id="submit-btn">Отправить сообщение <i class="fas fa-paper-plane"></i></button>
+                    <div id="form-status"></div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Для преподавателя информатики МОУ СОШ №3 с.п. Баксанёнок</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
